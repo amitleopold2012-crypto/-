@@ -78,65 +78,65 @@ body { font-family:"Heebo",Arial,sans-serif; background:#6a7060; color:var(--tex
 .ov-card.gold .ov-day { color:var(--gold); }
 .ov-card.pu .ov-day { color:var(--pu); }
 .ov-title { font-size:9.5px; font-weight:800; color:#111; margin-bottom:2px; }
-.ov-desc { font-size:8px; color:#555; line-height:1.5; }
-.dt { width:100%; border-collapse:collapse; font-size:9px; margin-bottom:9px; }
-.dt thead tr { background:linear-gradient(90deg,#080f02,#172208); }
-.dt thead th { color:#fff; padding:5px 8px; font-size:8.5px; font-weight:700; text-align:right; }
-.dt thead th.gold { color:var(--go); }
-.dt tbody tr { border-bottom:1px solid var(--mid); }
-.dt tbody tr:nth-child(even) { background:var(--gray); }
-.dt td { padding:5px 8px; font-size:9px; }
-.wbadge { display:inline-block; color:#fff; font-size:7.5px; font-weight:800; padding:2px 8px; border-radius:10px; }
-.wbadge.r1 { background:var(--rd); }
-.wbadge.r2 { background:#b03020; }
-.wbadge.r3 { background:var(--red); }
-.wbadge.g1 { background:var(--gd); }
-.wbadge.g2 { background:var(--green); }
-.wbadge.gold { background:var(--gold); }
-.train-block { margin-bottom:7px; }
-.part-header { background:linear-gradient(90deg,#0d1a05,#1c2e08); color:#fff; padding:5px 12px;
-  font-size:9.5px; font-weight:800; display:flex; align-items:center; gap:6px;
-  border-right:4px solid var(--red); margin-bottom:0; }
-.part-header .phl { font-size:8px; color:rgba(255,255,255,.55); font-weight:400; margin-right:auto; }
-.ex-row { display:flex; align-items:flex-start; gap:8px; padding:5px 10px; border-bottom:1px solid var(--mid); }
-.ex-row:last-child { border-bottom:none; }
-.ex-label { background:var(--rd); color:#fff; font-size:8px; font-weight:800;
-  width:16px; height:16px; border-radius:50%; display:flex; align-items:center; justify-content:center; flex-shrink:0; margin-top:1px; }
-.ex-body { flex:1; }
+.ov-desc { font-size:8.5px; color:#555; line-height:1.5; }
+.week-table { width:100%; border-collapse:collapse; font-size:8.5px; margin-bottom:9px; }
+.week-table th { background:#080f02; color:var(--go); font-weight:800; padding:5px 7px; text-align:right; font-size:8px; letter-spacing:.5px; }
+.week-table td { padding:5px 7px; border-bottom:1px solid var(--mid); vertical-align:top; line-height:1.45; }
+.week-table tr:nth-child(even) td { background:#f9f9f7; }
+.week-table td:first-child { font-weight:800; color:var(--rd); white-space:nowrap; }
+.xpert-cell { color:var(--rd); font-weight:800; }
+.prot50 { color:#b7770d; font-weight:700; }
+.prot15 { color:var(--gd); font-weight:700; }
+.siyarot-cell { color:var(--rl); font-weight:900; }
+.proto-box { border-radius:6px; padding:8px 12px; margin-bottom:7px; font-size:9px; line-height:1.6; }
+.proto-box.gold { background:#fdf6e3; border-right:4px solid var(--gold); }
+.proto-box.green { background:#f0f7e3; border-right:4px solid var(--green); }
+.proto-box.red { background:#fdf0f0; border-right:4px solid var(--red); }
+.proto-box strong { font-weight:800; }
+.warmup-box { background:#f8f8f6; border:1px solid var(--mid); border-radius:5px; padding:8px 12px; margin-bottom:9px; }
+.warmup-box p { font-size:9.5px; color:#333; line-height:1.6; }
+.train-block { display:flex; flex-direction:column; gap:5px; flex:1; overflow:hidden; }
+.ex-row { display:flex; align-items:flex-start; gap:8px; padding:5px 8px; background:var(--gray); border-radius:5px; border-right:3px solid var(--mid); }
+.ex-row.red { border-right-color:var(--red); }
+.ex-row.green { border-right-color:var(--green); }
+.ex-row.gold { border-right-color:var(--gold); }
+.ex-row.pu { border-right-color:var(--pu); }
+.ex-num { font-size:11px; font-weight:900; color:var(--red); min-width:16px; }
+.ex-row.green .ex-num { color:var(--gd); }
+.ex-row.gold .ex-num { color:var(--gold); }
+.ex-row.pu .ex-num { color:var(--pu); }
+.ex-info { flex:1; }
 .ex-name { font-size:9.5px; font-weight:800; color:#111; display:flex; align-items:center; gap:6px; flex-wrap:wrap; }
-.ex-name .yt { font-size:7.5px; background:#c0392b; color:#fff; padding:1px 5px; border-radius:3px; text-decoration:none; font-weight:700; }
-.ex-sets { font-size:8px; color:#444; margin-top:1px; }
-.ex-note { font-size:7.5px; color:#777; margin-top:1px; font-style:italic; }
-.warmup-box { background:#f0f4e8; border-right:3px solid var(--green); padding:7px 11px; margin-bottom:7px; border-radius:0 5px 5px 0; }
-.warmup-box p { font-size:8.5px; color:#333; line-height:1.6; }
-.hang-table { width:100%; border-collapse:collapse; font-size:8.5px; margin-top:3px; }
-.hang-table th { background:var(--gd); color:#fff; padding:3px 8px; text-align:right; }
-.hang-table td { padding:3px 8px; border-bottom:1px solid var(--mid); }
-.hang-table tr:nth-child(even) td { background:var(--gray); }
-.plank-row { display:flex; gap:6px; margin-top:3px; }
-.plank-box { flex:1; background:var(--gray); border:1px solid var(--mid); border-radius:4px; padding:5px 8px; text-align:center; }
-.plank-box .pw { font-size:8px; font-weight:800; color:var(--rd); }
-.plank-box .pd { font-size:7.5px; color:#555; margin-top:1px; }
-.int-note { background:#f8f4e8; border-right:3px solid var(--gold); padding:7px 11px; border-radius:0 5px 5px 0; font-size:8px; color:#444; line-height:1.6; margin-bottom:7px; }
-.guide-row { display:flex; gap:5px; margin-bottom:7px; flex-wrap:wrap; }
-.guide-pill { background:var(--gray); border:1px solid var(--mid); border-radius:12px; padding:3px 9px; font-size:8px; color:#333; }
-.guide-pill strong { color:var(--rd); }
-.mishol-block { margin-bottom:7px; }
-.mishol-row { display:flex; align-items:flex-start; gap:8px; padding:6px 10px; border-bottom:1px solid var(--mid); }
-.mishol-row:last-child { border-bottom:none; }
-.mishol-wk { background:var(--rd); color:#fff; font-size:7.5px; font-weight:800; padding:3px 7px; border-radius:10px; white-space:nowrap; flex-shrink:0; margin-top:1px; }
-.mishol-wk.g { background:var(--gd); }
-.mishol-wk.gold { background:var(--gold); }
-.mishol-title { font-size:9.5px; font-weight:800; color:#111; margin-bottom:2px; }
-.mishol-desc { font-size:8px; color:#555; line-height:1.55; }
-.pf { flex-shrink:0; display:flex; justify-content:space-between; align-items:center;
-  padding:5px 17px; background:#0d1205; border-top:2px solid var(--rd); margin-top:auto; }
-.ft { font-size:7px; color:rgba(255,255,255,.4); letter-spacing:1px; }
-.fp { font-size:7.5px; color:rgba(255,255,255,.6); font-weight:700; }
-.fb { font-size:7px; color:var(--go); font-weight:600; letter-spacing:.5px; }
+.ex-sets { font-size:8.5px; color:#555; margin-top:1px; }
+.yt { display:inline-flex; align-items:center; gap:3px; background:#ff0000; color:#fff;
+  font-size:7px; font-weight:700; padding:1px 6px; border-radius:3px;
+  text-decoration:none; letter-spacing:.3px; }
+.int-table { width:100%; border-collapse:collapse; font-size:9px; margin-bottom:10px; }
+.int-table th { background:#080f02; color:var(--go); font-weight:800; padding:5px 8px; text-align:right; }
+.int-table td { padding:6px 8px; border-bottom:1px solid var(--mid); }
+.int-table tr:nth-child(even) td { background:#f9f9f7; }
+.int-table td:first-child { font-weight:800; color:var(--rd); }
+.int-note { background:#080f02; border-right:4px solid var(--gold); padding:8px 12px; margin-bottom:10px; border-radius:0 5px 5px 0; }
+.int-note p { font-size:9.5px; color:rgba(255,255,255,.88); line-height:1.6; }
+.int-note strong { color:var(--go); }
+.nof-table { width:100%; border-collapse:collapse; font-size:9px; margin-bottom:10px; }
+.nof-table th { background:linear-gradient(90deg,var(--gd),var(--green)); color:#fff; font-weight:800; padding:5px 8px; text-align:right; }
+.nof-table td { padding:6px 8px; border-bottom:1px solid var(--mid); }
+.nof-table tr:nth-child(even) td { background:#f9f9f7; }
+.nof-table td:first-child { font-weight:800; color:var(--gd); }
+.dune-table { width:100%; border-collapse:collapse; font-size:9px; margin-bottom:10px; }
+.dune-table th { background:linear-gradient(90deg,#5b2c6f,var(--pu)); color:#fff; font-weight:800; padding:5px 8px; text-align:right; }
+.dune-table td { padding:6px 8px; border-bottom:1px solid var(--mid); }
+.dune-table tr:nth-child(even) td { background:#f9f9f7; }
+.dune-table td:first-child { font-weight:800; color:var(--pu); }
+.section-title { font-size:9px; font-weight:800; color:var(--rd); letter-spacing:1px; text-transform:uppercase; margin-bottom:5px; padding-bottom:3px; border-bottom:2px solid var(--red); display:inline-block; }
+.section-title.g { color:var(--gd); border-bottom-color:var(--green); }
+.section-title.pu { color:var(--pu); border-bottom-color:var(--pu); }
 </style>
 </head>
 <body>
+
+<!-- PAGE 1: Overview -->
 <div class="page">
   <div class="topbar"></div>
   <div class="ph">
@@ -151,74 +151,103 @@ body { font-family:"Heebo",Arial,sans-serif; background:#6a7060; color:var(--tex
     <div class="hero-content">
       <div class="hero-top">
         <div>
-          <div class="hero-badge">XPERT COMBAT FITNESS &middot; 8 WEEKS</div>
+          <div class="hero-badge">XPERT &mdash; כושר קרבי</div>
           <div class="hero-name"><span class="accent">בארי</span> ברדה</div>
           <div class="hero-sub">תוכנית אישית | כוח &middot; סיבולת &middot; אינטרוואלים | מזכרת בתיה</div>
-          <div class="hero-team">&#x26A1; צוות &#x201C;אלפי&#x201D; מזכרת בתיה | XPERT שני + רביעי</div>
+          <div class="hero-team">&#x26A1; צוות &ldquo;אלפי&rdquo; מזכרת בתיה | XPERT שני + רביעי</div>
         </div>
-      </div>
-      <div class="hero-stats">
-        <div class="hstat red"><div class="v">1.12</div><div class="l">התחלה</div></div>
-        <div class="hstat"><div class="v">8</div><div class="l">שבועות תוכנית</div></div>
-        <div class="hstat g"><div class="v">4:20</div><div class="l">קצב נפח</div></div>
+        <div class="hero-stats">
+          <div class="hstat red"><div class="v">14.12</div><div class="l">התחלה</div></div>
+          <div class="hstat"><div class="v">3</div><div class="l">שבועות</div></div>
+          <div class="hstat g"><div class="v">4:20</div><div class="l">קצב נפח</div></div>
+        </div>
       </div>
     </div>
   </div>
   <div class="pi">
-    <div class="tag r">&#x1F4C5; סקירת שבוע אימונים</div>
-    <div class="overview-grid">
-      <div class="ov-card green">
-        <div class="ov-day">ראשון &mdash; ריצת נפח &#x1F3C3;</div>
-        <div class="ov-desc">6&rarr;10 ק"מ, 1+ ק"מ בשבוע. קצב אחיד: 4:20 דק'/ק"מ. בניית תשתית אירובית.</div>
-      </div>
-      <div class="ov-card red">
-        <div class="ov-day">שני &mdash; XPERT &#x26A1;</div>
-        <div class="ov-desc">אימון קבוצתי מלא. עוצמה, טכניקה, לחץ קבוצתי. לא מפספסים.</div>
-      </div>
-      <div class="ov-card gold">
-        <div class="ov-day">שלישי &mdash; כוח עליון &#x1F4AA;</div>
-        <div class="ov-desc">שכיבות שמיכה &middot; מתח &middot; אחיזה &middot; כפיפות מרפקים &middot; לחיצת כתפיים.</div>
-      </div>
-      <div class="ov-card red">
-        <div class="ov-day">רביעי &mdash; XPERT &#x26A1;</div>
-        <div class="ov-desc">אימון קבוצתי מלא. עוצמה, טכניקה, לחץ קבוצתי. לא מפספסים.</div>
-      </div>
-      <div class="ov-card gold">
-        <div class="ov-day">חמישי &mdash; כוח תחתון &#x1F3CB;&#xFE0F;</div>
-        <div class="ov-desc">סקאווטים &middot; בולגרי &middot; דדליפט &middot; לאנ'ים &middot; סקוואט קפיצה.</div>
-      </div>
-      <div class="ov-card green">
-        <div class="ov-day">שישי &mdash; אינטרוואלים &#x1F3C3;</div>
-        <div class="ov-desc">6&ndash;8 ק"מ אינטרוואלים. חימום 1 ק"מ + קירור 500מ'.</div>
-      </div>
-      <div class="ov-card pu">
-        <div class="ov-day">שבת &mdash; אימון דיונה &#x26F0;&#xFE0F;</div>
-        <div class="ov-desc">ספרינטים, זחילות, מסעות &mdash; כולם בדיונה. אימון שונה כל שבוע.</div>
-      </div>
-    </div>
+    <div class="tag r">&#x1F4C5; לוח תוכנית שבועי | 3 שבועות עד סיירות 5.1</div>
     <div class="goal-box">
-      <p>&#x1F3AF; לגדול, להתחזק, להגיע מוכן יותר לשנה הבאה. גוף חזק מלמעלה עד למטה &mdash; שילוב של כוח, סיבולת ואינטרוואלים. XPERT שני ורביעי עם צוות אלפי. ריצת נפח בקצב <strong>4:20 דק'/ק"מ</strong>, מתחיל ב-6 ק"מ ועולה ב-1 ק"מ בשבוע עד 10 ק"מ.</p>
+      <p>&#x1F3AF; <strong>מטרה:</strong> הגעה ליום הסיירות (5/1) בשיא הכנה גופנית. 3 שבועות של בנייה מלאה, לאחריהם פרוטוקול הפחתת עומסים.</p>
     </div>
-    <table class="dt">
-      <thead><tr><th>שבוע</th><th>תאריכים</th><th>מרחק</th><th class="gold">קצב יעד</th><th>הערות</th></tr></thead>
+    <table class="week-table">
+      <thead>
+        <tr>
+          <th>יום</th>
+          <th>שבוע 1 | 14&ndash;20.12</th>
+          <th>שבוע 2 | 21&ndash;27.12</th>
+          <th>שבוע 3 + לפני סיירות</th>
+        </tr>
+      </thead>
       <tbody>
-        <tr><td><span class="wbadge r1">1</span></td><td>1.12&ndash;7.12</td><td>6 ק"מ</td><td>~4:20/ק"מ</td><td>כניסה לתוכנית</td></tr>
-        <tr><td><span class="wbadge r2">2</span></td><td>8.12&ndash;14.12</td><td>7 ק"מ</td><td>~4:20/ק"מ</td><td>עלייה ראשונה</td></tr>
-        <tr><td><span class="wbadge r3">3</span></td><td>15.12&ndash;21.12</td><td>8 ק"מ</td><td>~4:20/ק"מ</td><td>בניית בסיס</td></tr>
-        <tr><td><span class="wbadge g1">4</span></td><td>22.12&ndash;28.12</td><td>9 ק"מ</td><td>~4:20/ק"מ</td><td>מתקרבים לשיא</td></tr>
-        <tr><td><span class="wbadge g2">5</span></td><td>29.12&ndash;4.1</td><td>10 ק"מ</td><td>~4:20/ק"מ</td><td>&#x1F3C1; שיא &mdash; 10 ק"מ</td></tr>
-        <tr><td><span class="wbadge g1">6</span></td><td>5.1&ndash;11.1</td><td>10 ק"מ</td><td>~4:20/ק"מ</td><td>שמירה על שיא</td></tr>
-        <tr><td><span class="wbadge gold">7</span></td><td>12.1&ndash;18.1</td><td>10 ק"מ</td><td>~4:20/ק"מ</td><td>שמירה על שיא</td></tr>
-        <tr><td><span class="wbadge r1">8</span></td><td>19.1&ndash;25.1</td><td>5 ק"מ</td><td>~5:50/ק"מ</td><td>הורדת עומס</td></tr>
+        <tr>
+          <td>ראשון</td>
+          <td>ריצת נפח 6ק"מ</td>
+          <td>ריצת נפח 7ק"מ</td>
+          <td>ריצת נפח 8ק"מ <em>(28.12)</em></td>
+        </tr>
+        <tr>
+          <td>שני</td>
+          <td class="xpert-cell">&#x26A1; XPERT</td>
+          <td class="xpert-cell">&#x26A1; XPERT</td>
+          <td class="xpert-cell">&#x26A1; XPERT <em>(29.12)</em></td>
+        </tr>
+        <tr>
+          <td>שלישי</td>
+          <td>כוח עליון</td>
+          <td>כוח עליון</td>
+          <td class="prot50">כוח עליון 50% <em>(30.12)</em></td>
+        </tr>
+        <tr>
+          <td>רביעי</td>
+          <td class="xpert-cell">&#x26A1; XPERT</td>
+          <td class="xpert-cell">&#x26A1; XPERT</td>
+          <td class="prot50">&#x26A1; XPERT 50% <em>(31.12)</em></td>
+        </tr>
+        <tr>
+          <td>חמישי</td>
+          <td>כוח תחתון</td>
+          <td>כוח תחתון</td>
+          <td class="prot50">כוח תחתון 50% <em>(1.1)</em></td>
+        </tr>
+        <tr>
+          <td>שישי</td>
+          <td>אינטרוואלים</td>
+          <td>אינטרוואלים</td>
+          <td class="prot15">15 דק' קלה + מתיחות <em>(2.1)</em></td>
+        </tr>
+        <tr>
+          <td>שבת</td>
+          <td>דיונה &#x26F0;&#xFE0F;</td>
+          <td>דיונה &#x26F0;&#xFE0F;</td>
+          <td class="prot15">15 דק' קלה + מתיחות <em>(3.1)</em></td>
+        </tr>
+        <tr>
+          <td>ראשון</td>
+          <td>&mdash;</td>
+          <td>&mdash;</td>
+          <td class="prot15">15 דק' קלה + מתיחות <em>(4.1)</em></td>
+        </tr>
+        <tr>
+          <td>שני</td>
+          <td>&mdash;</td>
+          <td>&mdash;</td>
+          <td class="siyarot-cell">&#x26A1; יום סיירות! <em>(5.1)</em></td>
+        </tr>
       </tbody>
     </table>
-  </div>
-  <div class="pf">
-    <span class="ft">kosherkravi.co.il | XPERT</span>
-    <span class="fp">עמוד 1 מתוך 5</span>
-    <span class="fb">בארי ברדה | צוות &#x201C;אלפי&#x201D; מזכרת בתיה</span>
+    <div class="proto-box gold">
+      <strong>&#x1F7E1; 30.12&ndash;1.1 &mdash; פרוטוקול 50%:</strong> חצי עומס מהרגיל בכל אימון. חצי סטים, חצי זמן.
+    </div>
+    <div class="proto-box green">
+      <strong>&#x1F7E2; 2.1&ndash;4.1 &mdash; פרוטוקול לפני סיירות:</strong> 15 דק' ריצה קלה + מתיחות בלבד. לא יותר.
+    </div>
+    <div class="proto-box red">
+      <strong>&#x1F534; שני 5.1 &mdash; יום סיירות &#x26A1;</strong> | בהצלחה בארי!
+    </div>
   </div>
 </div>
+
+<!-- PAGE 2: כוח עליון -->
 <div class="page">
   <div class="topbar"></div>
   <div class="ph">
@@ -330,6 +359,16 @@ body { font-family:"Heebo",Arial,sans-serif; background:#6a7060; color:var(--tex
     <div class="htitle">&#x1F3CB;&#xFE0F; כוח פלג גוף תחתון | חמישי | <span>בארי ברדה</span></div>
     <div class="hicon"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHcAAAB3CAMAAAAO5y+4AAAF8WlUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4gPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iQWRvYmUgWE1QIENvcmUgNS42LWMxNDggNzkuMTY0MDM2LCAyMDE5LzA4LzEzLTAxOjA2OjU3ICAgICAgICAiPiA8cmRmOlJERiB4bWxuczpyZGY9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkvMDIvMjItcmRmLXN5bnRheC1ucyMiPiA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtbG5zOmRjPSJodHRwOi8vcHVybC5vcmcvZGMvZWxlbWVudHMvMS4xLyIgeG1sbnM6cGhvdG9zaG9wPSJodHRwOi8vbnMuYWRvYmUuY29tL3Bob3Rvc2hvcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RFdnQ9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZUV2ZW50IyIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgMjEuMCAoV2luZG93cykiIHhtcDpDcmVhdGVEYXRlPSIyMDIwLTA5LTEwVDE0OjQ2OjE3KzAzOjAwIiB4bXA6TW9kaWZ5RGF0ZT0iMjAyMC0wOS0xMFQxNDo0NzoyNiswMzowMCIgeG1wOk1ldGFkYXRhRGF0ZT0iMjAyMC0wOS0xMFQxNDo0NzoyNiswMzowMCIgZGM6Zm9ybWF0PSJpbWFnZS9wbmciIHBob3Rvc2hvcDpDb2xvck1vZGU9IjMiIHBob3Rvc2hvcDpJQ0NQcm9maWxlPSJzUkdCIElFQzYxOTY2LTIuMSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDo2ODU0ZjMyMy1lZTcxLTVmNGEtYWNhNS1mZGE1ZmZhZjYxODgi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" alt="icon"></div>
   </div>
+</div>
+
+<!-- PAGE 3: כוח תחתון -->
+<div class="page">
+  <div class="topbar"></div>
+  <div class="ph">
+    <img class="logo" src="data:image/png;base64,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" alt="XPERT">
+    <div class="htitle">&#x1F3CB;&#xFE0F; כוח פלג גוף תחתון | חמישי | <span>בארי ברדה</span></div>
+    <div class="hicon"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHcAAAB3CAMAAAAO5y+4AAAF8WlUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4gPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iQWRvYmUgWE1QIENvcmUgNS42LWMxNDggNzkuMTY0MDM2LCAyMDE5LzA4LzEzLTAxOjA2OjU3ICAgICAgICAiPiA8cmRmOlJERiB4bWxuczpyZGY9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkvMDIvMjItcmRmLXN5bnRheC1ucyMiPiA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtbG5zOmRjPSJodHRwOi8vcHVybC5vcmcvZGMvZWxlbWVudHMvMS4xLyIgeG1sbnM6cGhvdG9zaG9wPSJodHRwOi8vbnMuYWRvYmUuY29tL3Bob3Rvc2hvcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RFdnQ9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZUV2ZW50IyIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgMjEuMCAoV2luZG93cykiIHhtcDpDcmVhdGVEYXRlPSIyMDIwLTA5LTEwVDE0OjQ2OjE3KzAzOjAwIiB4bXA6TW9kaWZ5RGF0ZT0iMjAyMC0wOS0xMFQxNDo0NzoyNiswMzowMCIgeG1wOk1ldGFkYXRhRGF0ZT0iMjAyMC0wOS0xMFQxNDo0NzoyNiswMzowMCIgZGM6Zm9ybWF0PSJpbWFnZS9wbmciIHBob3Rvc2hvcDpDb2xvck1vZGU9IjMiIHBob3Rvc2hvcDpJQ0NQcm9maWxlPSJzUkdCIElFQzYxOTY2LTIuMSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDo2ODU0ZjMyMy1lZTcxLTVmNGEtYWNhNS1mZGE1ZmZhZjYxODgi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" alt="icon"></div>
+  </div>
   <div class="pi">
     <div class="tag g">&#x1F3CB;&#xFE0F; אימון פלג גוף תחתון &mdash; חמישי</div>
     <div class="warmup-box">
@@ -424,116 +463,74 @@ body { font-family:"Heebo",Arial,sans-serif; background:#6a7060; color:var(--tex
     <div class="htitle">&#x26A1; אינטרוואלים + ריצת נפח | <span>בארי ברדה</span></div>
     <div class="hicon"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHcAAAB3CAMAAAAO5y+4AAAF8WlUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4gPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iQWRvYmUgWE1QIENvcmUgNS42LWMxNDggNzkuMTY0MDM2LCAyMDE5LzA4LzEzLTAxOjA2OjU3ICAgICAgICAiPiA8cmRmOlJERiB4bWxuczpyZGY9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkvMDIvMjItcmRmLXN5bnRheC1ucyMiPiA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtbG5zOmRjPSJodHRwOi8vcHVybC5vcmcvZGMvZWxlbWVudHMvMS4xLyIgeG1sbnM6cGhvdG9zaG9wPSJodHRwOi8vbnMuYWRvYmUuY29tL3Bob3Rvc2hvcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RFdnQ9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZUV2ZW50IyIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgMjEuMCAoV2luZG93cykiIHhtcDpDcmVhdGVEYXRlPSIyMDIwLTA5LTEwVDE0OjQ2OjE3KzAzOjAwIiB4bXA6TW9kaWZ5RGF0ZT0iMjAyMC0wOS0xMFQxNDo0NzoyNiswMzowMCIgeG1wOk1ldGFkYXRhRGF0ZT0iMjAyMC0wOS0xMFQxNDo0NzoyNiswMzowMCIgZGM6Zm9ybWF0PSJpbWFnZS9wbmciIHBob3Rvc2hvcDpDb2xvck1vZGU9IjMiIHBob3Rvc2hvcDpJQ0NQcm9maWxlPSJzUkdCIElFQzYxOTY2LTIuMSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDo2ODU0ZjMyMy1lZTcxLTVmNGEtYWNhNS1mZGE1ZmZhZjYxODgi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" alt="icon"></div>
   </div>
-  <div class="pi">
-    <div class="tag r">&#x26A1; אינטרוואלים &mdash; שישי | 6&ndash;8 ק"מ</div>
-    <div class="int-note">כל שבוע: 6&ndash;8 ק"מ אינטרוואלים. חימום: 1 ק"מ קל לפני. קירור: 500מ' קל אחרי. קצבים מותאמים אישית לבארי.</div>
-    <table class="dt" style="font-size:8.5px;">
-      <thead><tr><th>שבוע</th><th>תאריכים</th><th>פורמט</th><th class="gold">קצב יעד</th><th>מנוחה</th><th>מוקד</th></tr></thead>
-      <tbody>
-        <tr><td><span class="wbadge r1">1</span></td><td>1.12&ndash;7.12</td><td>1,000מ'&times;7</td><td>3:50&ndash;4:00</td><td>2:00</td><td>כניסה &mdash; קצב בינוני</td></tr>
-        <tr><td><span class="wbadge r2">2</span></td><td>8.12&ndash;14.12</td><td>500מ'&times;13</td><td>3:40&ndash;3:50</td><td>1:30</td><td>ריצות קצרות</td></tr>
-        <tr><td><span class="wbadge r3">3</span></td><td>15.12&ndash;21.12</td><td>1,500מ'&times;5</td><td>4:00&ndash;4:10</td><td>2:30</td><td>סיבולת מהירה</td></tr>
-        <tr><td><span class="wbadge g1">4</span></td><td>22.12&ndash;28.12</td><td>300מ'&times;21</td><td>3:20&ndash;3:35</td><td>1:00</td><td>ספרינטים &mdash; עצימות גבוהה</td></tr>
-        <tr><td><span class="wbadge g2">5</span></td><td>29.12&ndash;4.1</td><td>2,000מ'&times;4</td><td>4:10&ndash;4:20</td><td>3:00</td><td>ריצות נפח מהירות</td></tr>
-        <tr><td><span class="wbadge g1">6</span></td><td>5.1&ndash;11.1</td><td>750מ'&times;9</td><td>3:45&ndash;3:55</td><td>1:45</td><td>&#x1F3C1; שבוע אתגר</td></tr>
-        <tr><td><span class="wbadge gold">7</span></td><td>12.1&ndash;18.1</td><td>600מ'&times;11</td><td>3:35&ndash;3:45</td><td>1:30</td><td>שבוע שיא &mdash; עצימות מקסימלית</td></tr>
-        <tr><td><span class="wbadge r1">8</span></td><td>19.1&ndash;25.1</td><td>1,500מ'&times;5</td><td>4:20&ndash;4:30</td><td>3:00</td><td>הורדת עומס</td></tr>
-      </tbody>
-    </table>
-    <div class="guide-row">
-      <div class="guide-pill"><strong>&#x2705;</strong> חימום חובה 1 ק"מ קל</div>
-      <div class="guide-pill"><strong>&#x2705;</strong> מנוחה פעילה &mdash; הליכה</div>
-      <div class="guide-pill"><strong>&#x2705;</strong> קירור 500מ' קל</div>
-      <div class="guide-pill"><strong>&#x2705;</strong> לא לצאת מהר מדי</div>
-    </div>
-    <div class="tag g">&#x1F3C3; ריצת נפח שבועית &mdash; ראשון</div>
-    <p style="font-size:8.5px;color:#333;margin-bottom:5px;">מטרה: לבנות בסיס אירובי חזק בקצב יציב. 6 ק"מ &rarr; 10 ק"מ. קצב יעד: <strong>4:20 דק'/ק"מ</strong>.</p>
-    <table class="dt" style="font-size:8.5px;">
-      <thead><tr><th>שבוע</th><th>תאריכים</th><th>מרחק</th><th class="gold">קצב יעד</th><th>זמן משוער</th><th>הערות</th></tr></thead>
-      <tbody>
-        <tr><td><span class="wbadge r1">1</span></td><td>1.12&ndash;7.12</td><td>6 ק"מ</td><td>~4:20/ק"מ</td><td>~26 דק'</td><td>כניסה &mdash; קצב אחיד</td></tr>
-        <tr><td><span class="wbadge r2">2</span></td><td>8.12&ndash;14.12</td><td>7 ק"מ</td><td>~4:20/ק"מ</td><td>~30 דק'</td><td>עלייה ראשונה</td></tr>
-        <tr><td><span class="wbadge r3">3</span></td><td>15.12&ndash;21.12</td><td>8 ק"מ</td><td>~4:20/ק"מ</td><td>~35 דק'</td><td>בסיס אירובי מתבסס</td></tr>
-        <tr><td><span class="wbadge g1">4</span></td><td>22.12&ndash;28.12</td><td>9 ק"מ</td><td>~4:20/ק"מ</td><td>~39 דק'</td><td>מתקרבים לשיא</td></tr>
-        <tr><td><span class="wbadge g2">5</span></td><td>29.12&ndash;4.1</td><td>10 ק"מ</td><td>~4:20/ק"מ</td><td>~43 דק'</td><td>&#x1F3C1; שיא &mdash; 10 ק"מ ראשון</td></tr>
-        <tr><td><span class="wbadge g1">6</span></td><td>5.1&ndash;11.1</td><td>10 ק"מ</td><td>~4:20/ק"מ</td><td>~43 דק'</td><td>שמירה על שיא</td></tr>
-        <tr><td><span class="wbadge gold">7</span></td><td>12.1&ndash;18.1</td><td>10 ק"מ</td><td>~4:20/ק"מ</td><td>~43 דק'</td><td>שמירה על שיא</td></tr>
-        <tr><td><span class="wbadge r1">8</span></td><td>19.1&ndash;25.1</td><td>5 ק"מ</td><td>~5:50/ק"מ</td><td>~29 דק'</td><td>הורדת עומס</td></tr>
-      </tbody>
-    </table>
-  </div>
-  <div class="pf">
-    <span class="ft">kosherkravi.co.il | XPERT</span>
-    <span class="fp">עמוד 4 מתוך 5</span>
-    <span class="fb">בארי ברדה | צוות &#x201C;אלפי&#x201D; מזכרת בתיה</span>
-  </div>
 </div>
+
+<!-- PAGE 4: Intervals + Nof + Dune -->
 <div class="page">
   <div class="topbar"></div>
   <div class="ph">
     <img class="logo" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPoAAABmCAMAAADVlnw3AAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAAAJcEhZcwAACxMAAAsTAQCanBgAAAMAUExURUxpcZ2fory9wJ2fory9wLS2uLy9wJGhPZGhPZGhPby9wJ2for6/wZGhPby9wJ2fory9wJ2foqisnZ2fopudoLy9wLy9wL6+wby9wJ2fop2fory9wL6/ws7P0by9wLq8vp+hpJqgh7u8v7y9wLy9wLy9wLy9wJ2foqGjptDR09DR076/wry9wLy9wJ2fopGhPZGhPc/Q0tHS1NHS1J2fop2for6/wrq7vr7Awry9wJ2fopGhPZ2fotHS1J2fotHS1NHS1J2fop2fop2fory9wM3O0J2fotHS1NHS1NHS1LGzta6ws52forCytZOkPsXGyLi5vLy9wLu8v7y9wMbHyZ2fopGhPZGhPdHS1KWnqqmrrsbHydHS1NHS1MzNz7u9wK6ws8LDxby9wLy9wLi5vLCytaaoq9HS1JGhPZGhPZ6go6SmqZ2for/Aw7a4uqutsKWnqrq7vre5u5GhPdHS1JGhPaKkp56go5GhPaKkp6aoq6iqrcvLzbCxtMzMzrCytaSmqamrrsXFyKWnqry9wJGhPdHS1JGhPc7O0J2fosvMzqmqrZmggoycO6SmqZGhPZ2fotHS1AAAALy9wMnKzMfIysLDxpCgPbm7vbe4u7S2uJ2vQp+hpKKkp6CyQ87P0aiqrby9wNDR0szNz87O0MzMzsTFxhAOB52uQsTGyHuINAsFBb7AwomWOsHBxJqsQQUAA76/wZSkPrGztq+xtJKiPZanP6yusaCipZ+xQ6qsr7W3unJ9MKOlqAEAAaWnqqeprAMAAZmqQLCytY6dPKK1RJutQZyuQamrrqyusK6wsxYVCp6wQpWlPnqGNIKPNoqZOp2wQiEgDg8KB4+fPAcBBBwcDBsZDJCePA0MBpamPyMjD3F8L0tQH4iWOQoIBGx1LaGzQ4yaO4WTOB8eDXR+MGNtKltjJoeUOX6LNVBVIWZwK3iDMiYmEDEzFUZLHiwtExMRCHaBMm95L2dwLCgpEYCNNVRcIzk9GTY5F6q+R67CSV9oKKe7RWRuKkJHHLVwnxUAAACPdFJOUwAcRew5BDc6/JKhogjBsvcihAFscO6AGo+74hJsXr4MJhNUxD78LegXpZ7UqTB4CDIq6JFKPpddKeog05cwsPrzQ8vDzGzcS9J9zn5V9ZT1a1CI8p8wY6A2N81Z93D29mytMzFKn6FAefCRqfL19vZseJ8l11KJ1Yrc7ufQIuq5ka629uHq2rXf+XJXR/19xGoPiwAACvBJREFUeNrtnHl8E8cVx9cGO8QYx7iA8YFtfBubw1zmCkcgJOGGJE04Ag1HSwgQoEnI2RwkbfPX2iPIkmyj9tOmtWtKpIquGrWuUm1lqa3kyDGW8YVt2RyGmsM2hwOk6UjWane12lnJKbW06e8PyX779vhq5s28nd0ZDPv2atHI7/C1b9++70GtWbMmGepBp54aJ0v06cXF9/F06NCh555buXLv3i1b9qxevXrz5s2bSqYWypJ9RTFPP/vos7/+6Y9/OPHhB0cVv3v/N0cO/+rnJSUlD6fKs9zfk0YvyZNnuM/YLY1eIs9wxxbtlkbfdL/s2cXQSx6Olmmdz5FEL5kg0+59/W5JdLmGO/Z4oiS6XMMde3yIFLpsw91d7ih02YZ7PzsSXbbhjqUlSqEvLJQr+5yDEujyDXdY7hLoJdNke/sedlAC/ZeyDXcs7WUJ9M2F8i33DWj0j1+TCPewOWEcpaWFEHvuBjT6rx9D7j4pZwhX943CQoodjX5kI2LnkfxBn+IHQmt8J2kDEv3w6ll+kyfmhlq8L0OiH8mP8JO8eFHItXWpbyDRfzvTT/KRIdjOpy5Dor+/0S/yhJDs41JTkOh7YoW77PImz8nFQpQdhf5JhiDc53mTF08P1dwmNQWF/vuxkuQjsZBVxNModEW6BHkCFsKKfhuFPjsWSZ4TFtL5fMTTCPSjGXEex+HF8gl0hv1tBPoH6xivZz+VU6AzVHkI9D+7w/3Zjz6VVaAzykOgr3zdVeZ/EaDnzJHFDfwEcfQTyyKwiLc+E6JPxzD5sfPQP/zb8tS3fiFEf1E2Azd54ugrl/1diJ4QJ59Bqwmi6P/8hxB9SBgmI00LBH0Fs9f4e4JTUyYPiF0a3dOjTx6BDwtG4cPm7hwIuyT6Yk+gr8KDVz+ZHDi7FDob6N91nYOgrVYtQVAmsswjktQScIuGFNooM8cGrSoNwbtkvoPnQFaVcxtuspJOf0LrOmcVaTXhBLyAMu89oF4KvNyl0D2B/sNnXKegqjs6jBSFH+887lFLi8pE4FRtS4vARrRw/I4f7zTqGmu56BTBPxBthjsZWzqqXVurOzprKejU3tHRTlHGzo5qioL/cA7Y0kmTLtdnpgTC/ogf6Gygz3WdoZHua229aTW3n2ko5ejqBXO9uYdnarhuI2tVNgvfaDnd2Mgtdy+Hhkufk/Xk2dLWS5SGUBmbWhsqdDhedrq19aJOea2htcZIk32tvCM29fSzP4EFyo5GX+zxvbf/UrWqqwCcVn5R3Qo40oM6qpFsBnxbDV5luqEHXrrooDjoZr6DHljatTp4oFOaKsJk7Aag14Hj1q8BuOKoPAdAt5FWXvU6TWmnMzrwEVig7Ej0IZ7U/QWcQb8Mr15X1m4xHPPIYFeDZqX5rN3O2tR2tf5sGW0r5fhB6zHQRNMcdJOtVM1utsMDXdORFWpQA9FVxlNA36zEcfKK8+d2/Av+wkba+iXgHtBuB3ccRODokB2JPt0r0Bl0pYa48Hk5o447x/SgzaFpZ03ltraTensFSdWXd3GsnV/DukBx0TW15ex2W7NFD87pvkChaylbD+c0Fd16cF45EHTsERT6LsYrbgTOR8cps5VkVKmqAfo2h7OFZ1RWSdYA+1nSWHX79m2dmTHf7gWgSUPzW3j2QA7HdaCXQq+ldex5lF/B6j9AdOxBcfTFnkHal3AvdG644o14kxOd12dp8TNO9KrqmxdvtngaNuU1b3SeqjSXpNF5naPG/A3QsXE/EkFfOoffo4ujEzUi6GbVDQPQl5vuHrrpm6DHi6GzAzNPcNGvw8tw+I1uOwlOXlAFJ3rhT0UrvKdPHz+XvTrt+b6+NpUc0O+fimjmPA38lGEeJsLkcNC1BE6rPNLRMNYrbtEUIY5ONJpNJtWtXn/Rm0iSrtTWAX3XLRV96zSvmYNHcktFfnV5oOiFU1EtfE6Yj2iH9M7PemM9I019DTC0ldWjSp0ydrS0VGsuAq/OzSd6swF0l2sJuv0UMPSS9RR+mYOOt8MjMSJslgF2boVT0f26z3B35Z/t10/VsTppt1vqmmxmcXTH+dJui8ViPwZqaOlSB2p76Zm6M3Uwx7HAbwvMW0473CkN2ddg8egUPDM4P4CU5smpUomsdwrPiOQnsga1Gn7e0HHRYYlVkAw6VXmx3xGAm/w2ko/eBMA5ZRVVA9Qud5gS9n/Dim9W/hsAiyCRVYNWmypgdCe51O3LImG4u1Lv9m5gZ6VWq+3wEqwcdMICABf9JjBAR0PrFbqKEEevgeiOWtIGGw8DlF7v+oL1/46VcKPrLgMDK5j0t/X/4oGg/2ChH3duvsMd1+AwQeWrq7xew7kZxXvamqs1TvRSZ4XXtPS4nGxWrSg5TlFdbb2dVThh0nb1VrBqrjhupQhNdVfPBUJTVd7G3XTW6P7BdwZY5tL3677DnaCsSh1fSh13FILArZXKKqOJSWlqtQ6Xk1VDoAZbyEqHttZZaZQOJUcOM+w9ahuVDtLZxVTyNqlw1xHnTg6wzP0YoBILd79Ed/Zd/rJDe/cHqN6dEjC5H8OSbLgP4JIomqapu08+wn/yhxb6PyLLhvsLq+4NWKtWDWCnALXzHv/j/KGAHkHI4imroMz9Qi+eJB/yBeLP3N7Y/qqPx42L5EK+SfxJ68rXsfWvCNETx8uCfBzi1YITRdBh/avC5+uyCPeNqBdKdrhc1r8ifKFEBuE+DvUa0TL3YFzay8LXiGaEfJmjXh7bm824peUI0BNzQ5s8GfXK4NEi1jFtqYB9fmiTI18UPcB1TUssllO4JyNfD17Cn/jko9xDN9yTkS+F78n2cg87KJtwX4OcCvBJkWCHOUtlEu770RNAfE1+yX1AFuG+HD3tJ9/n7LWwpTII9+XoyV5iE90E5Z4Tcsn8cvQUvyOis5kF7KEW7svREzsPIya1CthDK9xflJjO+xpqmmrqYi/2FSFE/qbEJG6JCey5oyaN4mjkitB5V/hNian7Hwe6bEHIoO+SWrBBtmvTzJNapkO2S5TMk1qcRbAOVXb4UEaZkUkuUzxrGjo0PBZaoiMzWa9trgGOiK2ZHC/GOngaLrUkj3A5onwFR/muKVDruCZFFLTM4lmWTISmpEd5NsU7SYNNLoEuXGIyg7n2LOfH7CQ3elYWY3dm+7Me5XnFONFHBxF63HDJ5beeF15fNlNvI4fuz1JkOW9lxygUKZGRvit8ZGYUrBywckdvL0pPT1+7BP4Qa+EfReERg1zmaPQF6AXnomcrtrjRo8S9MmGNZzELFIoxg93ARc+XXGqv5Cnsv44eo1CMHWTyiATpBRZ9riUbuT3crcwxbIXPHws1cx0TH6nhHq/wgv4KHzToTJmj0J/3mbpn8BorVzM3xvMvc28by2/OY7DgQY9OkF5MVSTQeej5a7F+9NkpUBkx8T7QR2elxAYPesR86SV0xQIdoq+LnejStuz+egHRC+KwuDi2WsfCniw9dlY2BJ29Nomb1A8y+vjFfiycLLZoNET3HqEUNnNOdFcnB0mXxGNBg86/wxZB/3GqOHqyED0mnlFskht9qyt3gKjvbAsWdK9xFd/oC57EAkLPGs0oK8od61v7WxVnnZ8YHOjeT4x8o4v36DCH3+9lGstrzlPcOXyku11JgX+v9fim9Ge6g6IZCcP5+j7Ujh07DhyIiop6DGrChLy8aeJDUmMKCsK9TOkxUawKnHUifmZBFNOsb40qyFjj8U2OKSjC/q//sf4DioqpHko6/WYAAAAASUVORK5CYII=" alt="XPERT">
-    <div class="htitle">&#x26F0;&#xFE0F; שבת &mdash; אימוני דיונה | <span>בארי ברדה</span></div>
+    <div class="htitle">&#x26A1; אינטרוואלים + נפח + דיונה | <span>בארי ברדה</span></div>
     <div class="hicon"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHcAAAB3CAMAAAAO5y+4AAAF8WlUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4gPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iQWRvYmUgWE1QIENvcmUgNS42LWMxNDggNzkuMTY0MDM2LCAyMDE5LzA4LzEzLTAxOjA2OjU3ICAgICAgICAiPiA8cmRmOlJERiB4bWxuczpyZGY9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkvMDIvMjItcmRmLXN5bnRheC1ucyMiPiA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtbG5zOmRjPSJodHRwOi8vcHVybC5vcmcvZGMvZWxlbWVudHMvMS4xLyIgeG1sbnM6cGhvdG9zaG9wPSJodHRwOi8vbnMuYWRvYmUuY29tL3Bob3Rvc2hvcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RFdnQ9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZUV2ZW50IyIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgMjEuMCAoV2luZG93cykiIHhtcDpDcmVhdGVEYXRlPSIyMDIwLTA5LTEwVDE0OjQ2OjE3KzAzOjAwIiB4bXA6TW9kaWZ5RGF0ZT0iMjAyMC0wOS0xMFQxNDo0NzoyNiswMzowMCIgeG1wOk1ldGFkYXRhRGF0ZT0iMjAyMC0wOS0xMFQxNDo0NzoyNiswMzowMCIgZGM6Zm9ybWF0PSJpbWFnZS9wbmciIHBob3Rvc2hvcDpDb2xvck1vZGU9IjMiIHBob3Rvc2hvcDpJQ0NQcm9maWxlPSJzUkdCIElFQzYxOTY2LTIuMSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDo2ODU0ZjMyMy1lZTcxLTVmNGEtYWNhNS1mZGE1ZmZhZjYxODgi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" alt="icon"></div>
   </div>
   <div class="pi2">
-    <div class="tag pu">&#x26F0;&#xFE0F; שבת &mdash; אימוני דיונה שבועיים | 7 שבועות</div>
-    <div class="goal-box"><p>חימום עצמאי לפני כל אימון: ~10 דקות עד הזעה. חימום מפרקים + ריצה קלה. לא קופצים לתוך אימון הדיונה ללא הכנה.</p></div>
-    <div class="mishol-block">
-      <div class="mishol-row">
-        <div class="mishol-wk">שבוע 1</div>
-        <div>
-          <div class="mishol-title">ספרינטים בדיונה</div>
-          <div class="mishol-desc">25 דק': 40מ' ריצה מעלה הדיונה + חזרה בהליכה, מנוחה 20 שנ' בין סט. מנוחה 5 דק'. חזרה עם שק על הצוואר: אותו הדבר שוב 25 דק'.</div>
-        </div>
-      </div>
-      <div class="mishol-row">
-        <div class="mishol-wk">שבוע 2</div>
-        <div>
-          <div class="mishol-title">זחילות בדיונה</div>
-          <div class="mishol-desc">25 דק': 40מ' זחילה מעלה הדיונה + חזרה בהליכה, מנוחה 20 שנ'. מנוחה 5 דק'. חזרה עם שק על הצוואר.</div>
-        </div>
-      </div>
-      <div class="mishol-row">
-        <div class="mishol-wk g">שבוע 3</div>
-        <div>
-          <div class="mishol-title">מסע 70 דק' &mdash; 20 ק"ג</div>
-          <div class="mishol-desc">מינ' 8 ק"מ בחול עמוק. ניתן לשלב ריצה קלה. אפשרות לאלונקה סגורה. לא לעצור.</div>
-        </div>
-      </div>
-      <div class="mishol-row">
-        <div class="mishol-wk">שבוע 4</div>
-        <div>
-          <div class="mishol-title">ספרינטים + זחילות בדיונה</div>
-          <div class="mishol-desc">40 דק' ספרינטים בדיונה: 40מ' ריצה מעלה, מנוחה 20 שנ'. מנוחה 5 דק'. 40 דק' זחילות: 40מ' זחילה מעלה, חזרה בהליכה, מנוחה 35 שנ'.</div>
-        </div>
-      </div>
-      <div class="mishol-row">
-        <div class="mishol-wk g">שבוע 5</div>
-        <div>
-          <div class="mishol-title">צוקון עם שק בדיונה</div>
-          <div class="mishol-desc">40מ' ריצה מעלה הדיונה + חזרה, שק 100% על הצוואר. כמה שיותר סבבים ב-25 דק'. מנוחה 5 דק'. חזרה שוב.</div>
-        </div>
-      </div>
-      <div class="mishol-row">
-        <div class="mishol-wk gold">שבוע 6</div>
-        <div>
-          <div class="mishol-title">מסע 90 דק' &mdash; 20 ק"ג</div>
-          <div class="mishol-desc">מינ' 10 ק"מ בחול עמוק. ניתן לשלב ריצה קלה. אפשרות לאלונקה סגורה. לא לעצור.</div>
-        </div>
-      </div>
-      <div class="mishol-row">
-        <div class="mishol-wk gold">שבוע 7</div>
-        <div>
-          <div class="mishol-title">ריצת ווסט + 12 סטים</div>
-          <div class="mishol-desc">ריצת ווסט 25 דק' בחול עמוק (~4 ק"מ+). מנוחה 4 דק'. 12 סטים: ספרינט 30מ' &rarr; זחילה חזרה (ללא שק) &rarr; 10 לחיצות כתפיים עם שק. מנוחה 35 שנ'. מנוחה 3 דק'. ריצת ווסט 20 דק' (~3.2 ק"מ).</div>
-        </div>
-      </div>
+    <div class="tag r">&#x26A1; אינטרוואלים &mdash; שישי | 3 שבועות</div>
+    <div class="int-note">
+      <p>&#x1F525; <strong>חימום לפני אינטרוואלים:</strong> 1.5ק"מ ריצה קלה &rarr; 4&times;100מ' סטריידס &rarr; מתיחות דינמיות. <strong>קצב:</strong> מאמץ גבוה, לא ספרינט מלא. <strong>מנוחה</strong> בין אינטרוואלים בעמידה.</p>
     </div>
-  </div>
-  <div class="pf">
-    <span class="ft">kosherkravi.co.il | XPERT</span>
-    <span class="fp">עמוד 5 מתוך 5</span>
-    <span class="fb">בארי ברדה | צוות &#x201C;אלפי&#x201D; מזכרת בתיה</span>
+    <table class="int-table">
+      <thead>
+        <tr><th>שבוע</th><th>תאריך</th><th>אינטרוואל</th><th>&times;</th><th>מנוחה</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>1</td><td>שישי 19.12</td><td>1000מ'</td><td>&times;7</td><td>2:30</td></tr>
+        <tr><td>2</td><td>שישי 26.12</td><td>500מ'</td><td>&times;13</td><td>1:30</td></tr>
+        <tr><td>3</td><td>שישי 2.1</td><td colspan="3" style="color:var(--gd);font-weight:700;">15 דק' ריצה קלה + מתיחות (פרוטוקול לפני סיירות)</td></tr>
+      </tbody>
+    </table>
+
+    <div class="tag g">&#x1F3C3; ריצת נפח &mdash; ראשון | קצב 4:20 דק'/ק"מ</div>
+    <table class="nof-table">
+      <thead>
+        <tr><th>שבוע</th><th>תאריך</th><th>מרחק</th><th>זמן משוער</th><th>קצב</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>1</td><td>ראשון 14.12</td><td>6ק"מ</td><td>~26 דק'</td><td>4:20</td></tr>
+        <tr><td>2</td><td>ראשון 21.12</td><td>7ק"מ</td><td>~30 דק'</td><td>4:20</td></tr>
+        <tr><td>3</td><td>ראשון 28.12</td><td>8ק"מ</td><td>~35 דק'</td><td>4:20</td></tr>
+      </tbody>
+    </table>
+
+    <div class="tag pu">&#x26F0;&#xFE0F; אימוני דיונה &mdash; שבת | 3 שבועות</div>
+    <table class="dune-table">
+      <thead>
+        <tr><th>שבוע</th><th>תאריך</th><th>אימון</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>שבת 20.12</td>
+          <td>ספרינטים בדיונה &mdash; 25 דק': 40מ' ריצה מעלה + חזרה בהליכה, מנוחה 20 שנ'. 5 דק' מנוחה. חזרה עם שק על הצוואר.</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>שבת 27.12</td>
+          <td>זחילות בדיונה &mdash; 25 דק': 40מ' זחילה מעלה + חזרה בהליכה, מנוחה 20 שנ'. 5 דק' מנוחה. חזרה עם שק על הצוואר.</td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>שבת 3.1</td>
+          <td style="color:var(--gd);font-weight:700;">15 דק' ריצה קלה + מתיחות (פרוטוקול לפני סיירות)</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="proto-box gold" style="margin-top:4px;">
+      <strong>&#x1F7E1; פרוטוקול 50% (30.12&ndash;1.1):</strong> כוח עליון + תחתון &mdash; חצי מספר הסטים בכל תרגיל. XPERT &mdash; 50% עצימות ומשך.
+    </div>
+    <div class="proto-box green">
+      <strong>&#x1F7E2; פרוטוקול 15 דק' (2.1&ndash;4.1):</strong> ריצה קלה 15 דק' + מתיחות סטטיות. שמירה על הגוף קל ורענן ליום הסיירות.
+    </div>
   </div>
 </div>
 
